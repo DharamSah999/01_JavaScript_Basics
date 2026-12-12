@@ -23,6 +23,41 @@ let booleanIsLoggedIn = Boolean(isLoggedIn)
 let someNumber = 35
 
 let stringNumber = String(someNumber)
-console.log(stringNumber);
-console.log(typeof stringNumber);
+// console.log(stringNumber);
+// console.log(typeof stringNumber);
 
+
+// ============================================================= Operations ===================================================================
+
+let value = 5
+let negValue = -value
+// console.log(negValue);
+
+
+// console.log(2+2);
+// console.log(4-2);
+// console.log(3*2);
+// console.log(2*3);
+// console.log(2/3);
+// console.log(2%3);
+
+
+let str_1 = "Bhagya"
+let str_2 = " Sah"
+
+let str_3 = str_1 + str_2
+// console.log(str_3);
+
+
+// console.log("1" + 3);
+// console.log(1 + "3");
+// console.log("1" + 2 + 3);
+// console.log(1 + 2 + "3");
+
+// console.log((3 * 5) + 5 % 3);
+
+console.log(+true); // not use 
+console.log(+""); // not use 
+
+
+// study of Prefix and Postfix HomeWork
