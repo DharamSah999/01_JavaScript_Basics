@@ -56,8 +56,15 @@ let str_3 = str_1 + str_2
 
 // console.log((3 * 5) + 5 % 3);
 
-console.log(+true); // not use 
-console.log(+""); // not use 
+// console.log(+true); // not use 
+// console.log(+""); // not use 
 
 
 // study of Prefix and Postfix HomeWork
+
+let gameCounnter = 100
+// gameCounnter++;
+++gameCounnter;
+
+// console.log(gameCounnter);
+
