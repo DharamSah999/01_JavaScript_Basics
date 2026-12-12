@@ -34,4 +34,29 @@ const myFunction = function () {
     console.log("Hello World");
 }
 
-console.log(typeof myName);
+// console.log(typeof myName);
+
+
+// ========================================================
+
+// Stack (Primitive) to give the Copy, Heap (Non Primitive) to give original value
+
+let myYtChannelName = "Sikxa"
+
+let anotherName = myYtChannelName;
+anotherName = "bnsah"
+
+// console.log(myYtChannelName);
+// console.log(anotherName);
+
+let user_one = {
+    email : "user@gmail.com",
+    name : "bnsah"
+}
+
+let user_two = user_one;
+
+user_one.email = "dharm@gmail.com"
+
+console.log(user_one.email);
+console.log(user_two.email);
