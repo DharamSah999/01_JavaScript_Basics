@@ -3,7 +3,7 @@ const repoCount = 50
 
 console.log(`My name is ${name}. My repo cooount is ${repoCount}`);
 
-const gameName = new String("bn-sah") // String is an Object
+const gameName = new String("bn-sah-com") // String is an Object
 // console.log(gameName.__proto__); 
 
 console.log(gameName.length);
@@ -23,3 +23,6 @@ console.log(newStringOne.trim());
 
 const url = "https://bnsah.com/bhagya%20sah"
 console.log(url.replace("%20","_"));
+console.log(url.includes("bnsah")); // return true or false
+
+console.log(gameName.split("-")); // return array
